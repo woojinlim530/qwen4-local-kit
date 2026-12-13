@@ -81,3 +81,14 @@ llama-server \
 If you want drop-in **Docker Compose GPU configs (`llama-server` + healthchecks)**, **hardened Linux `systemd` units**, **Nginx TLS + `X-API-Key` SSE streaming gateway**, and **ready-to-use `Continue` / `Cline` local IDE coding-agent configs**, grab the **$5 Production Pack (`$4` with code `PH20`)**:
 
 -> **[Qwen4 & Local LLM Production Self-Hosting Kit 2026](https://sellerprohq.gumroad.com/l/local-llm-selfhost-kit/PH20)**
+
+---
+
+## Live Hardware VRAM & Benchmark Calculators (`localaihardware.dev`)
+
+Check exact VRAM budgets, Q4/Q8/FP16 memory fits, and inline `GPQA` / `DeepSWE` / `MMLU-Pro` quality benchmarks across 532 verified models:
+- **[Interactive Local LLM Hardware Calculator](https://localaihardware.dev/)**
+- **[Full Model & GPU Benchmark Board](https://localaihardware.dev/?mode=benchmarks)**
+- **[Qwen4-35B-A3B VRAM & 1M Context Guide](https://localaihardware.dev/models/qwen4-35b-a3b)**
+- **[Amazon Ergo 1.1T MXFP4 Sizing Guide](https://localaihardware.dev/models/amazon-ergo)**
+- **[RTX 5090 (32GB)](https://localaihardware.dev/gpu/rtx-5090)** · **[RTX 4090 (24GB)](https://localaihardware.dev/gpu/rtx-4090)** · **[RTX 3090 (24GB)](https://localaihardware.dev/gpu/rtx-3090)** · **[All Hardware Guides](https://localaihardware.dev/learn)**
